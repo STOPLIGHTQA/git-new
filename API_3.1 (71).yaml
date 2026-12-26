@@ -187,6 +187,53 @@ paths:
           description: ''
       x-stoplight:
         id: dp9xns3e3ga75
+  '/users/{name}':
+    parameters:
+      - schema:
+          type: string
+        name: name
+        in: path
+        required: true
+    get:
+      summary: Get
+      tags:
+        - endpoint1
+      responses: {}
+      operationId: get-users-name
+      x-stoplight:
+        id: vlzzglbj00diy
+    post:
+      summary: Post
+      tags:
+        - endpoint1
+      responses: {}
+      operationId: post-users-name
+      x-stoplight:
+        id: bj8fzcrvu667y
+    put:
+      summary: Put
+      tags:
+        - endpoint1
+      responses: {}
+      operationId: put-users-name
+      x-stoplight:
+        id: dr9vhqqkmvtlw
+    patch:
+      summary: Patch
+      tags:
+        - endpoint1
+      responses: {}
+      operationId: patch-users-name
+      x-stoplight:
+        id: oo49mecy0u75r
+    delete:
+      summary: Delete
+      tags:
+        - endpoint1
+      responses: {}
+      operationId: delete-users-name
+      x-stoplight:
+        id: kpd6cg4zu579d
 components:
   securitySchemes:
     apiKey_1:

@@ -1,0 +1,23 @@
+title: M1
+x-stoplight:
+  id: imhq7r8vtnrwo
+type: object
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: a56sye3p4qf11
+    description: dfsdfsdfsd
+  name:
+    type: string
+    x-stoplight:
+      id: dubazkr23fpzc
+    description: dfsdsfsd
+  address:
+    type: string
+    x-stoplight:
+      id: 6p7rrstumdivp
+  phone:
+    type: number
+    x-stoplight:
+      id: wennoy4vmj135
