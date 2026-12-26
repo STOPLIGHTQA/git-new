@@ -1,0 +1,9 @@
+title: Model44444
+x-stoplight:
+  id: 1y564h8jyhrtm
+type: object
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: wx3z6l87ft2x2
