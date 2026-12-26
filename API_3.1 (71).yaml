@@ -286,3 +286,4 @@ components:
 security:
   - apiKey_1: []
 x-extension-1: null
+x-internal: true
